@@ -16,7 +16,7 @@ function App() {
       </nav>
       <div className="container">
 
-        <TodoForm />
+        <TodoForm listItems={todoList} />
         <TodoStats listItems={todoList} />
         <TodoFIlter listItems={todoList} />
       </div>
